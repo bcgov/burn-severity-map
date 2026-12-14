@@ -96,7 +96,7 @@ const config = {
     extensions: ['.tsx', '.ts', '.jsx', '.js'],
     // Explicit fallback for `process` (Webpack 5 removed auto-polyfills)
     fallback: {
-      process: require.resolve('process/browser.js'),
+      process: require.resolve('process/browser'),
     },
   },
   devtool: isProduction ? 'source-map' : 'eval-source-map',
