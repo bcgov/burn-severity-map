@@ -106,7 +106,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 @app.post("/burn-severity/run-analysis",response_model=BarcAnalysisResult)
-async def run_analysis(job:BsJob,redis_client: redis.Redis = Depends(get_redis)):
+async def run_analysis(job:BsJob,
+                       redis_client: redis.Redis = Depends(get_redis),
+                       token_payload: dict = Depends(verify_token)):
     # add job to redis queue-- use stream id for tracking
     # if a bs job id is needed in future add it to the BsJob model as str and populate
     # with str(uuid4())
