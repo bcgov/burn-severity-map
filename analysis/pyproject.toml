@@ -9,7 +9,6 @@ dependencies = [
     "flask-cors==6.0.2",
     "geopandas==1.1.3",
     "planetary-computer===1.0.0",
-    "pyjwt[crypto]==2.12.1",
     "pystac-client==0.9.0",
     "rasterio==1.5.0",
     "rio-cogeo==7.0.2",
